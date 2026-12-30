@@ -1,0 +1,30 @@
+{
+  "name": "armor-viewer",
+  "version": "0.1.0",
+  "description": "Render Minecraft armor textures on a posed 3D model of Steve",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "armor-viewer": "dist/src/cli.js"
+  },
+  "files": [
+    "dist/src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "test": "tsc && node --test dist/test/*.test.js"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^7.1.2"
+  }
+}
